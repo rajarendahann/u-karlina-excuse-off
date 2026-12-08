@@ -1,0 +1,1 @@
+The Redis cache cluster evicted the pricing service state because the TTL heartbeat collided with a leap second adjustment during peak UTC billing traffic spike.
